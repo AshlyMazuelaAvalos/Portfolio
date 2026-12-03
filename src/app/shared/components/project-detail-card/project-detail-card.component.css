@@ -20,10 +20,20 @@
 }
 
 .project-overview,
-.project-details {
+.project-details,
+.project-heading,
+.project-stack,
+.project-preview--placeholder,
+.design-brief,
+.project-comparison,
+.lean-ux-heading > div {
   display: flex;
+  flex-flow: column;
+}
+
+.project-overview,
+.project-details {
   min-width: 0;
-  flex-direction: column;
 }
 
 .project-overview {
@@ -31,9 +41,19 @@
 }
 
 .project-heading {
-  display: flex;
-  flex-direction: column;
   gap: 0.65rem;
+}
+
+.design-brief {
+  gap: 0.55rem;
+}
+
+.project-comparison {
+  gap: 0.65rem;
+}
+
+.lean-ux-heading > div {
+  gap: 0.35rem;
 }
 
 .project-kicker {
@@ -53,11 +73,17 @@
   overflow-wrap: anywhere;
 }
 
-.project-description {
+.project-description,
+.design-brief p,
+.comparison-card p,
+.lean-ux-panel p {
   margin: 0;
   color: var(--text-secondary);
-  line-height: 1.65;
   overflow-wrap: anywhere;
+}
+
+.project-description {
+  line-height: 1.65;
 }
 
 .project-visual-frame {
@@ -79,8 +105,6 @@
 }
 
 .project-preview--placeholder {
-  display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
@@ -95,8 +119,6 @@
 }
 
 .project-stack {
-  display: flex;
-  flex-direction: column;
   gap: 0.8rem;
 }
 
@@ -121,25 +143,10 @@
   gap: 1.35rem;
 }
 
-.design-brief {
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
 .design-brief p,
 .comparison-card p,
 .lean-ux-panel p {
-  margin: 0;
-  color: var(--text-secondary);
   line-height: 1.55;
-  overflow-wrap: anywhere;
-}
-
-.project-comparison {
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
 }
 
 .comparison-grid {
@@ -204,12 +211,6 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-}
-
-.lean-ux-heading > div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
 }
 
 .lean-ux-mark {
