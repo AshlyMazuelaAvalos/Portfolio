@@ -1,5 +1,11 @@
 <article class="project-detail-card">
-  <div class="project-visual">
+  <div class="project-overview">
+    <header class="project-heading">
+      <p class="project-kicker">{{ 'sections.projects.projectLabel' | translate }}</p>
+      <h3 class="project-title">{{ title() }}</h3>
+      <p class="project-description">{{ description() }}</p>
+    </header>
+
     <div class="project-visual-frame">
       @if (videoUrl(); as video) {
         <video
@@ -7,7 +13,7 @@
           [src]="video"
           [attr.aria-label]="title()"
           autoplay
-          controls= "hidden"  
+          [controls]="false"
           loop
           muted
           playsinline
@@ -19,7 +25,7 @@
           [ngSrc]="image"
           [alt]="imageAlt() || title()"
           fill
-          sizes="(max-width: 560px) calc(100vw - 2rem), (max-width: 800px) 42vw, 30vw"
+          sizes="(max-width: 560px) calc(100vw - 2rem), (max-width: 800px) 42vw, 40vw"
         />
       } @else {
         <div
@@ -37,71 +43,138 @@
       }
     </div>
 
-    <h3 class="project-title">{{ title() }}</h3>
-  </div>
-
-  <div class="project-content">
-    <p class="project-description">{{ description() }}</p>
-    <details class="project-description-accordion group">
-      <summary
-        class="flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-[var(--border-subtle)] px-4 py-3 text-left font-semibold text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--btn-primary-bg)]"
-      >
-        {{ 'sections.projects.descriptionToggle' | translate }}
-        <svg
-          class="h-4 w-4 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none"
-          viewBox="0 0 20 20"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="m5 7.5 5 5 5-5"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.75"
-          />
-        </svg>
-      </summary>
-      <p class="project-description-text">{{ description() }}</p>
-    </details>
-
     @if (technologies().length > 0) {
-      <ul class="project-technologies" [attr.aria-label]="'sections.projects.technologies' | translate">
-        @for (technology of technologies(); track technology.labelKey) {
-          <li>
-            <app-stack-pill
-              [label]="technology.labelKey | translate"
-              [iconUrl]="technology.iconUrl"
-            />
-          </li>
-        }
-      </ul>
+      <section class="project-stack" [attr.aria-label]="'sections.projects.technologies' | translate">
+        <h4 class="subsection-title">{{ 'sections.projects.techStack' | translate }}</h4>
+        <ul class="project-technologies">
+          @for (technology of technologies(); track technology.labelKey) {
+            <li>
+              <app-stack-pill
+                [label]="technology.labelKey | translate"
+                [iconUrl]="technology.iconUrl"
+              />
+            </li>
+          }
+        </ul>
+      </section>
     }
   </div>
 
-  @if (projectUrl() || designUrl()) {
-    <div class="project-actions" [attr.aria-label]="'sections.projects.projectActions' | translate">
-      @if (projectUrl(); as Project) {
-        <a
-          class="project-action project-action--primary"
-          [href]="Project"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {{ 'sections.projects.viewProject' | translate }}
-        </a>
-      }
+  <div class="project-details">
+    @if (designBrief(); as brief) {
+      <section class="design-brief">
+        <h4 class="subsection-title">{{ 'sections.projects.designBrief' | translate }}</h4>
+        <p>{{ brief }}</p>
+      </section>
+    }
 
-      @if (designUrl(); as design) {
-        <a
-          class="project-action project-action--secondary"
-          [href]="design"
-          target="_blank"
-          rel="noopener noreferrer"
+    @if (asIs() && toBe()) {
+      <section class="project-comparison" [attr.aria-label]="'sections.projects.comparison' | translate">
+        <h4 class="subsection-title">{{ 'sections.projects.comparison' | translate }}</h4>
+        <div class="comparison-grid">
+          <article class="comparison-card">
+            <span class="comparison-label">{{ 'sections.projects.asIs' | translate }}</span>
+            <p>{{ asIs() }}</p>
+          </article>
+          <span class="comparison-connector" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <article class="comparison-card comparison-card--future">
+            <span class="comparison-label">{{ 'sections.projects.toBe' | translate }}</span>
+            <p>{{ toBe() }}</p>
+          </article>
+        </div>
+      </section>
+    }
+
+    @if (hypothesis() || targetUsers() || keyOutcome()) {
+      <section class="lean-ux" [attr.aria-label]="'sections.projects.leanUxTitle' | translate">
+        <div class="lean-ux-heading">
+          <div>
+            <p class="project-kicker">{{ 'sections.projects.leanUxEyebrow' | translate }}</p>
+            <h4 class="subsection-title">{{ 'sections.projects.leanUxTitle' | translate }}</h4>
+          </div>
+          <span class="lean-ux-mark" aria-hidden="true">UX</span>
+        </div>
+
+        <div class="lean-ux-tabs" role="tablist" [attr.aria-label]="'sections.projects.leanUxTitle' | translate">
+          <button
+            [id]="projectId() + '-hypothesis-tab'"
+            class="lean-ux-tab"
+            type="button"
+            role="tab"
+            [attr.aria-selected]="selectedLeanUxSection() === 'hypothesis'"
+            [attr.aria-controls]="projectId() + '-lean-ux-panel'"
+            (click)="selectLeanUxSection('hypothesis')"
+          >{{ 'sections.projects.hypothesis' | translate }}</button>
+          <button
+            [id]="projectId() + '-targetUsers-tab'"
+            class="lean-ux-tab"
+            type="button"
+            role="tab"
+            [attr.aria-selected]="selectedLeanUxSection() === 'targetUsers'"
+            [attr.aria-controls]="projectId() + '-lean-ux-panel'"
+            (click)="selectLeanUxSection('targetUsers')"
+          >{{ 'sections.projects.targetUsers' | translate }}</button>
+          <button
+            [id]="projectId() + '-keyOutcome-tab'"
+            class="lean-ux-tab"
+            type="button"
+            role="tab"
+            [attr.aria-selected]="selectedLeanUxSection() === 'keyOutcome'"
+            [attr.aria-controls]="projectId() + '-lean-ux-panel'"
+            (click)="selectLeanUxSection('keyOutcome')"
+          >{{ 'sections.projects.keyOutcome' | translate }}</button>
+        </div>
+
+        <div
+          [id]="projectId() + '-lean-ux-panel'"
+          class="lean-ux-panel"
+          role="tabpanel"
+          aria-live="polite"
+          [attr.aria-labelledby]="projectId() + '-' + selectedLeanUxSection() + '-tab'"
         >
-          {{ 'sections.projects.viewDesign' | translate }}
-        </a>
-      }
-    </div>
-  }
+          @switch (selectedLeanUxSection()) {
+            @case ('hypothesis') { <p>{{ hypothesis() }}</p> }
+            @case ('targetUsers') { <p>{{ targetUsers() }}</p> }
+            @case ('keyOutcome') { <p>{{ keyOutcome() }}</p> }
+          }
+        </div>
+      </section>
+    }
+
+    @if (projectUrl() || designUrl()) {
+      <div class="project-actions" [attr.aria-label]="'sections.projects.projectActions' | translate">
+        @if (projectUrl(); as project) {
+          <a
+            class="project-action project-action--primary"
+            [href]="project"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'sections.projects.viewProject' | translate }}
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5.5 14.5 14 6m0 0H7m7 0v7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        }
+
+        @if (designUrl(); as design) {
+          <a
+            class="project-action project-action--secondary"
+            [href]="design"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'sections.projects.viewDesign' | translate }}
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5.5 14.5 14 6m0 0H7m7 0v7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        }
+      </div>
+    }
+  </div>
 </article>

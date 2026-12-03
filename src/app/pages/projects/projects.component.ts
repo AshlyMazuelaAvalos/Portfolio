@@ -17,6 +17,12 @@ export class ProjectsComponent {
   readonly featuredProjects: readonly {
     titleKey: string;
     descriptionKey: string;
+    designBriefKey?: string;
+    asIsKey?: string;
+    toBeKey?: string;
+    hypothesisKey?: string;
+    targetUsersKey?: string;
+    keyOutcomeKey?: string;
     projectUrl?: string | null;
     designUrl?: string | null;
     imageUrl?: string;
@@ -27,19 +33,29 @@ export class ProjectsComponent {
       imageUrl: 'assets/images/projects/AgileFlow/agileflow.png',
       titleKey: 'sections.projects.projects.agileflow.title',
       descriptionKey: 'sections.projects.projects.agileflow.description',
+      designBriefKey: 'sections.projects.projects.agileflow.designBrief',
+      asIsKey: 'sections.projects.projects.agileflow.asIs',
+      toBeKey: 'sections.projects.projects.agileflow.toBe',
+      hypothesisKey: 'sections.projects.projects.agileflow.hypothesis',
+      targetUsersKey: 'sections.projects.projects.agileflow.targetUsers',
+      keyOutcomeKey: 'sections.projects.projects.agileflow.keyOutcome',
       projectUrl: 'https://github.com/AshlyMazuelaAvalos/audio-analysis',
       technologies: [
         { labelKey: 'labels.education' },
         { labelKey: 'labels.dataScience' },
         { labelKey: 'labels.projectManagement' },
-        { labelKey: 'labels.kanban' },
-        { labelKey: 'labels.python', iconUrl: 'assets/icons/tech/python.svg' },
       ],
     },
     {
       imageUrl: 'assets/images/projects/Modal/modal.png',
       titleKey: 'sections.projects.projects.modal.title',
       descriptionKey: 'sections.projects.projects.modal.description',
+      designBriefKey: 'sections.projects.projects.modal.designBrief',
+      asIsKey: 'sections.projects.projects.modal.asIs',
+      toBeKey: 'sections.projects.projects.modal.toBe',
+      hypothesisKey: 'sections.projects.projects.modal.hypothesis',
+      targetUsersKey: 'sections.projects.projects.modal.targetUsers',
+      keyOutcomeKey: 'sections.projects.projects.modal.keyOutcome',
       projectUrl: 'https://modal4se.vercel.app',
       technologies: [
         { labelKey: 'labels.figma', iconUrl: 'assets/icons/tech/figma.svg' },
@@ -52,6 +68,12 @@ export class ProjectsComponent {
       imageUrl: 'assets/images/projects/Turin/Turin.png',
       titleKey: 'sections.projects.projects.turin.title',
       descriptionKey: 'sections.projects.projects.turin.description',
+      designBriefKey: 'sections.projects.projects.turin.designBrief',
+      asIsKey: 'sections.projects.projects.turin.asIs',
+      toBeKey: 'sections.projects.projects.turin.toBe',
+      hypothesisKey: 'sections.projects.projects.turin.hypothesis',
+      targetUsersKey: 'sections.projects.projects.turin.targetUsers',
+      keyOutcomeKey: 'sections.projects.projects.turin.keyOutcome',
       designUrl:
         'https://www.figma.com/design/nPkzP7yxrpgAnmz65t94yT/turin?node-id=0-1&t=RmR81A59HU8G0Loa-1',
       technologies: [
@@ -61,16 +83,15 @@ export class ProjectsComponent {
       ],
     },
     {
-      videoUrl: 'assets/images/videos/elizasmemories/elizasmemoriesdemo.mp4',
-      titleKey: 'sections.projects.projects.elizasmemories.title',
-      descriptionKey: 'sections.projects.projects.elizasmemories.description',
-      projectUrl: 'https://github.com/AshlyMazuelaAvalos/ElizasMemories',
-      technologies: [{ labelKey: 'RPG Maker MZ' }, { labelKey: 'labels.education' }],
-    },
-    {
-      imageUrl: 'assets/images/projects/portfolio.png',
+      videoUrl: 'assets/images/videos/Portfoliovideo.mp4',
       titleKey: 'sections.projects.projects.portfolio.title',
       descriptionKey: 'sections.projects.projects.portfolio.description',
+      designBriefKey: 'sections.projects.projects.portfolio.designBrief',
+      asIsKey: 'sections.projects.projects.portfolio.asIs',
+      toBeKey: 'sections.projects.projects.portfolio.toBe',
+      hypothesisKey: 'sections.projects.projects.portfolio.hypothesis',
+      targetUsersKey: 'sections.projects.projects.portfolio.targetUsers',
+      keyOutcomeKey: 'sections.projects.projects.portfolio.keyOutcome',
       projectUrl: 'https://github.com/AshlyMazuelaAvalos/Portfolio',
       designUrl:
         'https://www.figma.com/design/qWKh9fXTeVbQkYUKafbsI5/Portafolio?node-id=2122-154&t=RmR81A59HU8G0Loa-0',
@@ -81,30 +102,5 @@ export class ProjectsComponent {
         { labelKey: 'labels.tailwind', iconUrl: 'assets/icons/tech/tailwind.svg' },
       ],
     },
-    /*{
-      imageUrl: 'assets/images/projects/AIAlpha/IAAlphapage.png',
-      titleKey: 'sections.projects.projects.aialphaanalytics.title',
-      descriptionKey: 'sections.projects.projects.aialphaanalytics.description',
-      projectUrl: 'https://www.aialphaanalytics.com',
-      technologies: [
-        { labelKey: 'labels.branding' },
-        { labelKey: 'labels.vue', iconUrl: 'assets/icons/tech/vue.svg' },
-        { labelKey: 'labels.sass', iconUrl: 'assets/icons/tech/sass.svg' },
-        { labelKey: 'labels.node', iconUrl: 'assets/icons/tech/node.svg' },
-        { labelKey: 'labels.aws', iconUrl: 'assets/icons/tech/aws.svg' },
-      ],
-    },
-  {
-      imageUrl: 'assets/images/projects/Svalinn/Svalinncard.png',
-      titleKey: 'sections.projects.projects.svalinn.title',
-      descriptionKey: 'sections.projects.projects.svalinn.description',
-      projectUrl: 'https://svalinncybersecurity.com',
-      technologies: [
-        { labelKey: 'labels.vue', iconUrl: 'assets/icons/tech/vue.svg' },
-        { labelKey: 'labels.sass', iconUrl: 'assets/icons/tech/sass.svg' },
-        { labelKey: 'labels.node', iconUrl: 'assets/icons/tech/node.svg' },
-        { labelKey: 'labels.aws', iconUrl: 'assets/icons/tech/aws.svg' },
-      ],
-    },*/
   ];
 }

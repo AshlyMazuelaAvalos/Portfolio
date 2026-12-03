@@ -6,10 +6,17 @@
   <div class="projects-list">
     @for (project of featuredProjects; track project.titleKey) {
       <app-project-detail-card
+        [projectId]="project.titleKey"
         [title]="project.titleKey | translate"
         [imageUrl]="project.imageUrl"
         [videoUrl]="project.videoUrl"
         [description]="project.descriptionKey | translate"
+        [designBrief]="project.designBriefKey ? (project.designBriefKey | translate) : undefined"
+        [asIs]="project.asIsKey ? (project.asIsKey | translate) : undefined"
+        [toBe]="project.toBeKey ? (project.toBeKey | translate) : undefined"
+        [hypothesis]="project.hypothesisKey ? (project.hypothesisKey | translate) : undefined"
+        [targetUsers]="project.targetUsersKey ? (project.targetUsersKey | translate) : undefined"
+        [keyOutcome]="project.keyOutcomeKey ? (project.keyOutcomeKey | translate) : undefined"
         [technologies]="project.technologies"
         [projectUrl]="project.projectUrl"
         [designUrl]="project.designUrl"

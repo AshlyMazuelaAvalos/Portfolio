@@ -2,28 +2,69 @@
 
 .project-detail-card {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr) minmax(10rem, 0.55fr);
-  gap: clamp(1.5rem, 4vw, 3.25rem);
-  align-items: center;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
   width: 100%;
   padding: clamp(1.25rem, 3vw, 2rem);
-  border: 1px solid var(--border-subtle);
+  border: var(--border-card);
   border-radius: 2rem;
-  background-color: var(--card-bg);
+  background:
+    radial-gradient(ellipse at 4% 0%, color-mix(in srgb, var(--btn-primary-bg) 10%, transparent), transparent 38%),
+    var(--card-bg);
   color: var(--text-primary);
+  box-shadow: 0 1.2rem 3rem color-mix(in srgb, var(--bg-canvas) 32%, transparent);
 }
 
-.project-visual {
+.project-overview,
+.project-details {
+  display: flex;
   min-width: 0;
-  text-align: center;
+  flex-direction: column;
+}
+
+.project-overview {
+  gap: 1.5rem;
+}
+
+.project-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.project-kicker {
+  margin: 0;
+  color: var(--btn-primary-bg);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.project-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+
+.project-description {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
 .project-visual-frame {
   position: relative;
   width: 100%;
-  aspect-ratio: 1.43;
+  aspect-ratio: 1.35;
   overflow: hidden;
-  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--border-subtle) 65%, transparent);
+  border-radius: 1.25rem;
+  background: color-mix(in srgb, var(--bg-canvas) 70%, var(--card-bg));
+  box-shadow: 0 0.75rem 1.75rem color-mix(in srgb, var(--bg-canvas) 24%, transparent);
 }
 
 .project-preview {
@@ -39,14 +80,6 @@
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  border: 1px solid var(--border-subtle);
-  background:
-    radial-gradient(
-      ellipse at 50% 35%,
-      color-mix(in srgb, var(--btn-primary-bg) 28%, transparent),
-      transparent 68%
-    ),
-    color-mix(in srgb, var(--bg-canvas) 72%, var(--card-bg));
   color: var(--text-secondary);
   font-size: 0.875rem;
 }
@@ -57,79 +90,232 @@
   color: var(--btn-primary-bg);
 }
 
-.project-title {
-  margin: 1rem 0 0;
-  color: var(--text-primary);
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
-  line-height: 1.2;
-  overflow-wrap: anywhere;
-}
-
-.project-content {
+.project-stack {
   display: flex;
-  min-width: 0;
   flex-direction: column;
-  justify-content: center;
-  gap: 2rem;
+  gap: 0.8rem;
 }
 
-.project-description {
+.subsection-title {
   margin: 0;
   color: var(--text-primary);
-}
-
-.project-description-accordion {
-  display: none;
-}
-
-.project-description-accordion summary {
-  list-style: none;
-}
-
-.project-description-accordion summary::-webkit-details-marker {
-  display: none;
+  font-size: 1rem;
+  font-weight: 750;
+  line-height: 1.3;
 }
 
 .project-technologies {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.55rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.project-actions {
+.project-details {
+  gap: 1.35rem;
+}
+
+.design-brief {
   display: flex;
   flex-direction: column;
+  gap: 0.55rem;
+}
+
+.design-brief p,
+.comparison-card p,
+.lean-ux-panel p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.project-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0.65rem;
+}
+
+.comparison-card {
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--bg-canvas) 48%, var(--card-bg));
+}
+
+.comparison-card--future {
+  border-color: color-mix(in srgb, var(--btn-primary-bg) 52%, var(--border-subtle));
+  background: color-mix(in srgb, var(--btn-primary-bg) 9%, var(--card-bg));
+}
+
+.comparison-label {
+  display: inline-flex;
+  margin-bottom: 0.45rem;
+  color: var(--text-primary);
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.comparison-card--future .comparison-label {
+  color: var(--btn-primary-bg);
+}
+
+.comparison-card p {
+  font-size: 0.85rem;
+}
+
+.comparison-connector {
+  display: grid;
+  width: 1.5rem;
+  place-items: center;
+  color: var(--btn-primary-bg);
+}
+
+.comparison-connector svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.lean-ux {
+  padding: 1rem;
+  border: 1px solid color-mix(in srgb, var(--btn-primary-bg) 34%, var(--border-subtle));
+  border-radius: 1.25rem;
+  background: color-mix(in srgb, var(--btn-primary-bg) 5%, var(--card-bg));
+}
+
+.lean-ux-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 1rem;
+}
+
+.lean-ux-heading > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.lean-ux-mark {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--btn-primary-bg) 42%, transparent);
+  border-radius: 0.85rem;
+  background: color-mix(in srgb, var(--btn-primary-bg) 13%, var(--card-bg));
+  color: var(--btn-primary-bg);
+  font-size: 0.75rem;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+}
+
+.lean-ux-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  padding: 0.25rem;
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--bg-canvas) 60%, var(--card-bg));
+}
+
+.lean-ux-tab {
+  min-height: 2.4rem;
+  flex: 1 1 auto;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 0.7rem;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.lean-ux-tab:hover {
+  color: var(--text-primary);
+}
+
+.lean-ux-tab[aria-selected='true'] {
+  border-color: color-mix(in srgb, var(--btn-primary-bg) 35%, transparent);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  box-shadow: 0 0.2rem 0.65rem color-mix(in srgb, var(--bg-canvas) 26%, transparent);
+}
+
+.lean-ux-tab:focus-visible,
+.project-action:focus-visible {
+  outline: 2px solid var(--btn-primary-bg);
+  outline-offset: 3px;
+}
+
+.lean-ux-panel {
+  min-height: 4.1rem;
+  padding: 0.85rem 0.2rem 0.1rem;
+}
+
+.lean-ux-panel p {
+  font-size: 0.9rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: auto;
+  padding-top: 0.2rem;
 }
 
 .project-action {
   display: inline-flex;
-  min-height: 3.25rem;
+  min-height: 2.9rem;
+  flex: 1 1 auto;
   align-items: center;
   justify-content: center;
-  padding: 0.75rem 1rem;
+  gap: 0.55rem;
+  padding: 0.7rem 1rem;
   border: 1px solid transparent;
-  border-radius: 0.875rem;
+  border-radius: 0.9rem;
   font: inherit;
-  font-weight: 700;
+  font-size: 0.88rem;
+  font-weight: 750;
   text-align: center;
   text-decoration: none;
   transition:
     transform 180ms ease,
     background-color 180ms ease,
-    border-color 180ms ease;
+    border-color 180ms ease,
+    box-shadow 180ms ease;
 }
 
 .project-action:hover {
   transform: translateY(-2px);
 }
 
-.project-action:focus-visible {
-  outline: 2px solid var(--btn-primary-bg);
-  outline-offset: 3px;
+.project-action svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 auto;
 }
 
 .project-action--primary {
@@ -143,24 +329,7 @@
   color: var(--btn-secondary-text);
 }
 
-@media (max-width: 800px) {
-  .project-detail-card {
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    gap: 1.5rem;
-  }
-
-  .project-actions {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    justify-content: flex-end;
-  }
-
-  .project-action {
-    min-width: 10rem;
-  }
-}
-
-@media (max-width: 560px) {
+@media (max-width: 640px) {
   .project-detail-card {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
@@ -168,50 +337,51 @@
     border-radius: 1.5rem;
   }
 
-  .project-visual-frame {
-    aspect-ratio: 1.35;
+  .project-overview {
+    gap: 1rem;
   }
 
   .project-title {
-    margin-top: 0.75rem;
-    font-size: 1.625rem;
+    font-size: 1.75rem;
   }
 
-  .project-content {
+  .project-details {
     gap: 1.25rem;
   }
 
-  .project-description {
-    display: none;
-  }
-
-  .project-description-accordion {
-    display: block;
-  }
-
-  .project-description-text {
-    margin: 0.75rem 0 0;
-    color: var(--text-secondary);
-    line-height: 1.6;
-    overflow-wrap: anywhere;
-  }
-
-  .project-technologies {
-    gap: 0.5rem;
-  }
-
   .project-actions {
-    grid-column: auto;
     flex-direction: column;
   }
+}
 
-  .project-action {
+@media (max-width: 390px) {
+  .comparison-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .comparison-connector {
     width: 100%;
+    height: 1rem;
+    transform: rotate(90deg);
+  }
+
+  .lean-ux-tabs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lean-ux-tab {
+    text-align: left;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .project-action {
-    transition: none;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
