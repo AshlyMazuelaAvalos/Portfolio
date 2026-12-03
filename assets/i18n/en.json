@@ -104,39 +104,62 @@
     "projects": {
       "title": "Featured projects",
       "description": "Within the process of growing my professional career, I can not only show you my work experience, but I must also show you the projects that I have developed in my free time or as part of my training as a professional.",
+      "projectLabel": "Selected project",
+      "techStack": "Built with",
+      "designBrief": "Design brief",
+      "comparison": "From challenge to direction",
+      "asIs": "As-Is",
+      "toBe": "To-Be",
+      "leanUxEyebrow": "Product thinking",
+      "leanUxTitle": "Discover the Lean UX of this project",
+      "hypothesis": "Hypothesis",
+      "targetUsers": "Target users",
+      "keyOutcome": "Key outcome",
       "previewUnavailable": "Preview unavailable",
       "technologies": "Technologies used",
       "projectActions": "Project links",
       "viewProject": "View project",
       "viewDesign": "View design",
       "projects": {
-        "svalinn": {
-          "title": "Svalinn Cybersecurity Landing Page",
-          "description": "Svalinn is a cybersecurity company that offers consulting services and security solutions for businesses. The project consisted of designing and developing the company's landing page, ensuring an intuitive and accessible user experience."
-        },
-        "aialphaanalytics": {
-          "title": "AI Alpha Analytics Landing Page and Brand Identity",
-          "description": "AI Alpha Analytics is a technology company specialized in developing advanced AI-driven solutions aimed at addressing complex challenges and enhancing efficiency in the healthcare and digital rehabilitation sectors. The project involved designing and developing the company's landing page, along with creating its brand identity, logos, and brand manual, ensuring an intuitive and accessible user experience."
-        },
         "agileflow": {
           "title": "AgileFlow UV",
-          "description": "AgileFlow UV is a framework that allows students from the University of Valparaíso (UV) to implement agile methodologies in their semester projects. The project involved designing, implementing, and validating this framework, ensuring that teams can manage their projects efficiently and collaboratively in educational environments."
-        },
-        "elizasmemories": {
-          "title": "Eliza's Memories",
-          "description": "Interactive visual novel and narrative adventure that takes players through the memories and correspondence of Elizabeth Schuyler Hamilton. Set in temporal jumps from the revolutionary camps of 1780 to mid-19th century New York. A demo developed to familiarize myself with game development and interactive storytelling."
+          "description": "Framework that helps students at the University of Valparaíso apply agile methods in semester-long projects.",
+          "designBrief": "Create a collaborative and practical flow that brings agile project management closer to the academic context.",
+          "asIs": "Within the course, teams may have difficulties applying knowledge about agile methods and coordinating tasks, roles, and progress throughout the semester.",
+          "toBe": "A shared explanatory framework provides a clear way to apply and evaluate agile methods in semester-long projects, with a collaborative and practical workflow.",
+          "hypothesis": "If teams use a lightweight agile framework, they can coordinate their semester-long projects more consistently and learn these methodologies in a practical way.",
+          "targetUsers": "Teachers looking to teach and implement agile methodologies in their courses.",
+          "keyOutcome": "Teams can organize, track, and communicate project progress in a shared flow without affecting the academic flow."
         },
         "turin": {
-          "title": "Turin! | Interior Tourism",
-          "description": "Multi-platform mobile application developed with Flutter, designed to provide users with an interactive and personalized tourism experience. The project is still in development but focuses on offering detailed information about tourist destinations, activities, and local services, with an emphasis on accessibility and usability."
+          "title": "Turin! | Tourism to the interior",
+          "description": "Mobile application that seeks to bring closer and decentralize the tourist experiences of a region in an interactive, personalized, and accessible way.",
+          "designBrief": "Help visitors explore local tourism with useful information about destinations, activities, and services in an accessible mobile experience.",
+          "asIs": "Tourist information can be scattered and hinder the discovery of local places and services outside the dominant tourist environment.",
+          "toBe": "A mobile guide brings together details of destinations and local options in a personalized and decentralized experience.",
+          "hypothesis": "If visitors find relevant local information in a single application, they can plan trips with greater confidence and better understand places outside dominant tourist areas.",
+          "targetUsers": "Visitors who want to explore little-known local destinations and are looking for nearby activities and services.",
+          "keyOutcome": "Users find useful information about each destination and make better-informed travel decisions, decentralizing regional tourism."
         },
         "portfolio": {
           "title": "Personal Portfolio",
-          "description": "Personal portfolio developed with Angular, designed to showcase projects, experience, and skills in a clear and attractive manner. The project includes interactive sections and a responsive design that adapts to different devices."
+          "description": "Personal portfolio developed with Angular, designed to showcase projects, experience, and skills in a clear and attractive manner. The project includes interactive sections and a responsive design that adapts to different devices.",
+          "designBrief": "Bring projects, experience, and technical skills together in a polished portfolio that is easy to explore across devices.",
+          "asIs": "Professional work and skills are harder to assess when presented across separate pages or formats.",
+          "toBe": "A responsive portfolio gives visitors one clear place to explore work, background, and ways to connect.",
+          "hypothesis": "If recruiters and collaborators can quickly understand the work and experience, they can make a more informed decision to connect.",
+          "targetUsers": "Recruiters, potential collaborators, clients, and peers reviewing a software engineer's work.",
+          "keyOutcome": "Visitors can understand Ashly's experience and projects and reach the relevant project or contact link."
         },
-        "model": {
+        "modal": {
           "title": "MODAL4SE LandingPage",
-          "description": "MODAL4SE is a research group at the University of Valparaíso dedicated to model-driven software engineering (MDD) and the integration of generative artificial intelligence. For this project, the team not only designed and implemented the lab’s landing page but also developed its brand identity and various merchandising elements for the Fondecyt Iniciación project."
+          "description": "A research-group website and visual identity for MODAL4SE, focused on model-driven software engineering and generative AI.",
+          "designBrief": "Present MODAL4SE's research clearly while creating a consistent identity for its digital presence and project materials.",
+          "asIs": "Research information and project identity are difficult to communicate without a unified public-facing experience.",
+          "toBe": "A dedicated landing page and cohesive visual identity make the group's work easier to discover and recognize.",
+          "hypothesis": "If the lab's research and identity are presented as one coherent experience, visitors can understand its focus and work more quickly.",
+          "targetUsers": "Researchers, prospective collaborators, students, and visitors interested in software engineering research.",
+          "keyOutcome": "A clear digital entry point that communicates the lab's focus and presents its identity consistently."
         }
       }
     },

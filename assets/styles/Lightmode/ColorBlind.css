@@ -25,7 +25,7 @@
   --color-error: var(--color-red-error);
   --card-bg: var(--color-purple-transparent-02);
   --card-text: var(--color-slate-900);
-  --card-highligh: var(--color-purple-transparent-63);
+  --card-highlight: var(--color-purple-secondary);
   --input: var(--color-periwinkle-transparent);
   --link-decoration: underline;
 }

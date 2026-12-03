@@ -100,6 +100,17 @@
     "projects": {
       "title": "Proyectos destacados",
       "description": "Dentro del proceso del crecimiento de mi carrera profesional, no solo puedo mostrate mi experiencia laboral, sino que también debo mostrarte los proyectos que he desarrollado en mi tiempo libre o como parte de mi formación como profesional",
+      "projectLabel": "Proyecto destacado",
+      "techStack": "Tecnologías",
+      "designBrief": "Brief de diseño",
+      "comparison": "Del desafío a la propuesta",
+      "asIs": "As-Is",
+      "toBe": "To-Be",
+      "leanUxEyebrow": "Pensamiento de producto",
+      "leanUxTitle": "Descubre el Lean UX de este proyecto",
+      "hypothesis": "Hipótesis",
+      "targetUsers": "Usuarios objetivo",
+      "keyOutcome": "Resultado clave",
       "descriptionToggle": "Ver descripción del proyecto",
       "previewUnavailable": "Vista previa no disponible",
       "technologies": "Tecnologías utilizadas",
@@ -107,33 +118,45 @@
       "viewProject": "Ver proyecto",
       "viewDesign": "Ver diseño",
       "projects": {
-        "svalinn": {
-          "title": "LandingPage de Svalinn Cybersecurity",
-          "description": "Svalinn es una empresa de ciberseguridad que ofrece servicios de consultoría y soluciones de seguridad para empresas. El proyecto consistió en diseñar y desarrollar la landing page de la empresa, asegurando una experiencia de usuario intuitiva y accesible."
-        },
-        "aialphaanalytics": {
-          "title": "LandingPage e imagen de marca de AI Alpha Analytics",
-          "description": "AI Alpha Analytics es una empresa de tecnología especializada en el desarrollo de soluciones avanzadas impulsadas por inteligencia artificial (IA), orientada a resolver desafíos complejos y potenciar la eficiencia en el sector de la salud y la rehabilitación digital. El proyecto consistió en diseñar y desarrollar la landing page de la empresa, junto con la creación de su identidad de marca, logotipos y manual de marca, asegurando una experiencia de usuario intuitiva y accesible."
-        },
         "agileflow": {
           "title": "AgileFlow UV",
-          "description": "AgileFlow UV es un marco de trabajo que permite a estudiantes de la Universidad de Valparaíso (UV) implementar metodologías ágiles en sus proyectos semestrales. El proyecto consistió en diseñar, implementar y validar este marco de trabajo, asegurando que los equipos puedan gestionar sus proyectos de manera eficiente y colaborativa en entornos educativos."
-        },
-        "elizasmemories": {
-          "title": "Eliza's Memories",
-          "description": "Novela visual interactiva y aventura narrativa que transporta al jugador a través de los recuerdos y la correspondencia de Elizabeth Schuyler Hamilton. Ambientada en saltos temporales que van desde los campamentos revolucionarios de 1780 hasta el Nueva York de mediados del siglo XIX. Demo desarrollado con el fin de familiarizarse con la creación de videojuegos y narrativa interactiva."
+          "description": "Marco de trabajo que ayuda a entregar directrices para evaluar y aplicar métodos ágiles en contextos educativos usando proyectos semestrales como eje de aprendizaje.",
+          "designBrief": "Crear un flujo colaborativo y práctico que acerque la gestión ágil de proyectos al contexto académico.",
+          "asIs": "Dentro de la catedra los equipos pueden tener dificultades para aplicar los conocimientos sobre métodos ágiles y coordinar tareas, roles y avances durante el semestre.",
+          "toBe": "Un marco explicativo compartido ofrece una forma clara para aplicar y evaluar métodos ágiles en proyectos semestrales, con un flujo de trabajo colaborativo y práctico.",
+          "hypothesis": "Si los equipos usan un marco ágil liviano, podrán coordinar sus proyectos semestrales con mayor consistencia y aprender de forma práctica estas metodologías.",
+          "targetUsers": "Docentes que buscan enseñar e implementar metodologías ágiles en sus cursos.",
+          "keyOutcome": "Los equipos pueden organizar, seguir y comunicar el avance del proyecto en un flujo compartido sin afectar el flujo académico."
         },
         "turin": {
           "title": "Turin! | Turismo al interior",
-          "description": "Aplicación movil multiplataforma desarrollada con Flutter, diseñada para ofrecer a los usuarios una experiencia de turismo interactiva y personalizada. El proyecto aún en desarrollo, pero se centra en proporcionar información detallada sobre destinos turísticos, actividades y servicios locales, con un enfoque en la accesibilidad y la usabilidad."
+          "description": "Aplicación móvil que busca acercar y descentralizar las experiencias turísticas de una región de forma interactiva, personalizada y accesible.",
+          "designBrief": "Ayudar a visitantes a explorar el turismo local poco concurrido con información útil sobre destinos, actividades y servicios en una experiencia móvil accesible.",
+          "asIs": "La información turística puede estar dispersa y dificultar el descubrimiento de lugares y servicios locales fuera del entorno turístico dominante.",
+          "toBe": "Una guía móvil reúne detalles de destinos y opciones locales en una experiencia personalizada y descentralizada.",
+          "hypothesis": "Si los visitantes encuentran información local relevante en una sola aplicación, podrán planificar viajes con mayor confianza y conocer mejor los lugares fuera de las zonas turísticas dominantes.",
+          "targetUsers": "Visitantes que deseen explorar destinos locales poco conocidos y buscan actividades y servicios cercanos.",
+          "keyOutcome": "Los usuarios encuentran información útil de cada destino y toman decisiones de viaje mejor informadas, descentralizando el turismo regional."
         },
         "portfolio": {
           "title": "Portfolio Personal",
-          "description": "Portfolio personal desarrollado con Angular, diseñado para mostrar proyectos, experiencia y habilidades de manera clara y atractiva. El proyecto incluye secciones interactivas y un diseño responsivo que se adapta a diferentes dispositivos."
+          "description": "Portafolio personal desarrollado con Angular para presentar proyectos, experiencia y habilidades de forma clara y adaptable a distintos dispositivos.",
+          "designBrief": "Reunir proyectos, experiencia y habilidades técnicas en un portafolio cuidado y fácil de recorrer desde cualquier dispositivo.",
+          "asIs": "El trabajo y las habilidades profesionales son más difíciles de evaluar cuando aparecen dispersos en distintos formatos.",
+          "toBe": "Un portafolio adaptable ofrece un único lugar para explorar proyectos, trayectoria y formas de contacto.",
+          "hypothesis": "Si reclutadores y colaboradores comprenden rápidamente el trabajo y la experiencia, podrán decidir mejor si conectar.",
+          "targetUsers": "Reclutadores, colaboradores, clientes y colegas que revisan el trabajo de una ingeniera de software.",
+          "keyOutcome": "Los visitantes comprenden la experiencia y los proyectos de Ashly y acceden fácilmente a cada proyecto o contacto."
         },
         "modal": {
           "title": "MODAL4SE LandingPage",
-          "description": "MODAL4SE es un grupo de investigación de la universidad de Valparaíso, dedicado a la ingeniería de software dirigida por modelos (MDD) y la integración de inteligencia artificial generativa. En este proyecto no solo se diseñó e implementó la landingpage del laboratorio sino que también su imagen de marca y distintos elementos de Merchandising para el proyecto Fondecyt Iniciación."
+          "description": "Sitio e identidad visual para MODAL4SE, grupo de investigación en ingeniería de software dirigida por modelos e inteligencia artificial generativa.",
+          "designBrief": "Presentar con claridad la investigación de MODAL4SE y crear una identidad coherente para su presencia digital e investigaciones.",
+          "asIs": "Sin una experiencia pública unificada, la investigación y la identidad del grupo son más difíciles de comunicar.",
+          "toBe": "Una landing page y una identidad visual coherente hacen que el trabajo del grupo sea más fácil de descubrir y reconocer.",
+          "hypothesis": "Si la investigación y la identidad del laboratorio se presentan como una experiencia unificada, las visitas comprenderán mejor su foco.",
+          "targetUsers": "Investigadores, posibles colaboradores, estudiantes y personas interesadas en ingeniería de software.",
+          "keyOutcome": "Un punto de entrada digital claro que comunica el foco del laboratorio y presenta su identidad de forma consistente."
         }
       }
     },
