@@ -24,7 +24,7 @@
   --chip-text: var(--color-black-night);
   --card-bg: var(--color-navy-dark);
   --card-text: var(--color-slate-300);
-  --card-highligh: var(--color-mauve-light);
+  --card-highlight: var(--color-mauve-light);
   --input: var(--color-indigo-subtle);
   --link-decoration: none;
 }

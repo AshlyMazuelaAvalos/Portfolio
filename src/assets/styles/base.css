@@ -76,6 +76,7 @@
   --color-navy-bar-transparent: #d9d9d908;
 
   --color-purple-accessible: #88419d; /* [INTACTO] Primary Button Colorblind */
+  --color-purple-secondary: #ad4bca; /* [INTACTO] Primary Button Colorblind */
   --color-periwinkle: #8da0cb; /* [INTACTO] Línea principal Colorblind */
   --color-periwinkle-light: #a4b9eb; /* [INTACTO] Línea principal Colorblind */
   --color-slate-900: #1b1e2b; /* Canvas Dark Colorblind */
@@ -99,6 +100,10 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+::selection {
+  background-color: var(--color-mauveL-transparent);
 }
 
 html,

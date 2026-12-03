@@ -94,7 +94,7 @@ export class ProjectsComponent {
       keyOutcomeKey: 'sections.projects.projects.portfolio.keyOutcome',
       projectUrl: 'https://github.com/AshlyMazuelaAvalos/Portfolio',
       designUrl:
-        'https://www.figma.com/design/qWKh9fXTeVbQkYUKafbsI5/Portafolio?node-id=2122-154&t=RmR81A59HU8G0Loa-0',
+        'https://www.figma.com/design/qWKh9fXTeVbQkYUKafbsI5/Portafolio?node-id=2002-573&p=f&t=3fAO7GMsfCuU1ZWn-0',
       technologies: [
         { labelKey: 'labels.figma', iconUrl: 'assets/icons/tech/figma.svg' },
         { labelKey: 'labels.angular', iconUrl: 'assets/icons/tech/angular.svg' },
