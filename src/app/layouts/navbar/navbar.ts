@@ -56,9 +56,9 @@ export class NavbarComponent implements AfterViewInit {
 
   navItems = [
     { label: 'nav.about', id: 'about-me' },
+    { label: 'nav.projects', id: 'proyectos' },
     { label: 'nav.stack', id: 'stack' },
     { label: 'nav.experience', id: 'experiencia' },
-    { label: 'nav.projects', id: 'proyectos' },
     { label: 'nav.contact', id: 'contacto' },
   ];
 
